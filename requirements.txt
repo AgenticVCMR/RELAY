@@ -1,0 +1,11 @@
+numpy==2.3.5
+opencv-python-headless==5.0.0.93
+pydantic==2.13.5
+openai==3.16.2
+# embed step (GPU)
+torch==2.13.0
+torchcodec==0.16.0
+transformers==5.17.0
+qwen-vl-utils==0.0.14
+huggingface_hub==1.32.0
+pillow==12.3.0
