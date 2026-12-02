@@ -53,10 +53,9 @@ and for the interval widened by 2 s on each side (`--margin`).
 
 ```bibtex
 @article{xu2026towards,
-  title   = {Towards Agentic Video Corpus Moment Retrieval},
-  author  = {Xu, Chenwei and Wu, Shang and Pan, Zhenyu and Zhang, Jianshu and Maneriker, Pranav and Lu, Lie and
-             Du, Fan and Li, Manling and Liu, Han},
-  journal = {arXiv preprint arXiv:2611.29877},
-  year    = {2026}
+  title={Towards Agentic Video Corpus Moment Retrieval},
+  author={Xu, Chenwei and Wu, Shang and Pan, Zhenyu and Zhang, Jianshu and Maneriker, Pranav and Lu, Lie and Du, Fan and Li, Manling and Liu, Han},
+  journal={arXiv preprint arXiv:2611.29877},
+  year={2026}
 }
 ```
